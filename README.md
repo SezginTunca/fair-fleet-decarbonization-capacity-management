@@ -73,7 +73,7 @@ python3 scripts/s06_ablation_study.py
 
 If you use this codebase, please cite:
 
-> Tunca, S., Tosunoğlu, Z. *Fair and effective decarbonization of shared fishing fleets: lessons for environmental capacity management*. Submitted to *Journal of Environmental Management*.
+
 
 ---
 
