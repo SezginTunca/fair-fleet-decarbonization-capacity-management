@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-v3_06_ablation_study.py
+s06_ablation_study.py
 =======================
-Step 6 of Ocean Engineering (OE-D-26-13535) Revision:
+Step 6 — Five-Module Component-Removal Experiments:
 Formal 5-Module Ablation Study quantifying the marginal contribution of:
   1. Hydrodynamic Power Scaling (vs. naive linear EII = kW/GT benchmark)
   2. Unsupervised GMM ML Typologies (vs. coarse GFCM administrative labels)
@@ -41,7 +41,7 @@ os.makedirs(FIGURES_V3, exist_ok=True)
 
 def run_ablation_suite():
     print("=" * 72)
-    print(" v3_06_ablation_study.py — 5-Module Ablation Experiments")
+    print(" s06_ablation_study.py — 5-Module Ablation Experiments")
     print("=" * 72)
 
     df = pd.read_parquet(os.path.join(RESULTS_V3, "fleet_v3_master.parquet"))
