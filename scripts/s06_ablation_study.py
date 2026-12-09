@@ -13,8 +13,6 @@ Formal 5-Module Ablation Study quantifying the marginal contribution of:
        - Selective Decommissioning lever
   4. Dynamic Endogenous ABM & Rebound Controls (vs. static 10-yr extrapolation
      and vs. dynamic ABM without carbon pricing / effort restraint)
-
-Addresses Reviewer 2 Comment (7).
 """
 
 import os
