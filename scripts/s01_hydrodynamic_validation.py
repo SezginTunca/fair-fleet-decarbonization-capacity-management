@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-v3_01_hydrodynamic_validation.py
+s01_hydrodynamic_validation.py
 =================================
-Step 1 of Ocean Engineering (OE-D-26-13535) Revision:
+Step 1 — Hydrodynamic Power-Tonnage Scaling and Physical Validation:
 Multi-parameter physical validation of the hydrodynamic power scaling model.
 
-Addresses Reviewer 2 Comment (2):
+Core Tasks:
   1. Extends single-variable kW ~ GT^gamma with volumetric hull fullness (GT / LOA^3),
      granular ISSCFG gear subtypes (gear1), and hull construction material (Wood, FRP, Metal).
   2. Stratifies the fleet by vessel Froude number (Fr = V / sqrt(g * LOA)) into
@@ -116,7 +116,7 @@ def holtrop_mennen_gear_drag_check() -> pd.DataFrame:
 
 def main():
     print("=" * 72)
-    print(" v3_01_hydrodynamic_validation.py — Physical Hydrodynamic Validation")
+    print(" s01_hydrodynamic_validation.py — Physical Hydrodynamic Validation")
     print("=" * 72)
 
     df = pd.read_parquet(DATA_PATH)
