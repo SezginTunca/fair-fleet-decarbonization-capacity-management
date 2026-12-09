@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-v3_05_abm_calibrated_sobol.py
+s05_abm_calibrated_sobol.py
 =============================
-Step 5 of Ocean Engineering (OE-D-26-13535) Revision:
+Step 5 — Ten-Year Behavioral Fleet Simulation and Global Sensitivity Analysis:
 Empirically Calibrated Endogenous Agent-Based Model (2026-2035) and
 Global Sobol Variance-Based Sensitivity Analysis (SALib).
 
-Addresses Reviewer 2 Comment (6):
+Core Tasks:
   1. Eliminates all hardcoded rebound ramps and fixes the typology string bug.
   2. Computes vessel-level annual effort rebound strictly endogenously via Eq. (4)
      inside each GSA fishing ground across 10 annual time steps.
@@ -303,7 +303,7 @@ def simulate_abm(base: dict, regime: str, params: dict, seed: int = 42, return_t
 
 def main():
     print("=" * 72)
-    print(" v3_05_abm_calibrated_sobol.py — Calibrated Endogenous ABM & Sobol GSA")
+    print(" s05_abm_calibrated_sobol.py — Calibrated Endogenous ABM & Sobol GSA")
     print("=" * 72)
 
     df = pd.read_parquet(os.path.join(RESULTS_V3, "fleet_v3_master.parquet"))
