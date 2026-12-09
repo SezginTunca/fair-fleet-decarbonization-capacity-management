@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-v3_04_exact_momilp_and_benchmarks.py
+s04_exact_momilp_and_benchmarks.py
 ====================================
-Step 4 of Ocean Engineering (OE-D-26-13535) Revision:
+Step 4 — Equity-Constrained Multi-Objective Fleet Optimization and Strategy Benchmarking:
 Exact Branch-and-Cut HiGHS MOMILP and Comprehensive 6-Strategy Optimization Benchmarking
 on the unified Operational Tier-2 CO2 baseline (N = 67,666 parameterized vessels).
 
-Addresses Reviewer 2 Comment (5):
+Core Tasks:
   1. Solves the exact 202,998-binary-variable MOMILP via scipy.optimize.milp (HiGHS)
      across 21 budgets (€0M to €600M, step €30M), logging exact MIP optimality gaps
      (<= 1e-4) and wall-clock runtimes.
@@ -501,7 +501,7 @@ def compute_v1_uniform_on_tier2(df: pd.DataFrame, params: dict) -> pd.DataFrame:
 
 def main():
     print("=" * 72)
-    print(" v3_04_exact_momilp_and_benchmarks.py — Exact HiGHS MOMILP & 6-Strategy Benchmark")
+    print(" s04_exact_momilp_and_benchmarks.py — Exact HiGHS MOMILP & 6-Strategy Benchmark")
     print("=" * 72)
 
     df = pd.read_parquet(os.path.join(RESULTS_V3, "fleet_v3_master.parquet"))
