@@ -1,9 +1,10 @@
 # Fair and effective decarbonization of shared fishing fleets: lessons for environmental capacity management
 
+**Target Journal:** *Journal of Environmental Management*
 
 ---
 
-##Overview
+## Overview
 
 This repository provides the clean, reproducible Python codebase (six core analytical modules, **zero datasets**) supporting the manuscript:
 
@@ -66,14 +67,6 @@ python3 scripts/s04_exact_momilp_and_benchmarks.py
 python3 scripts/s05_abm_calibrated_sobol.py
 python3 scripts/s06_ablation_study.py
 ```
-
----
-
-## Citation
-
-If you use this codebase, please cite:
-
-
 
 ---
 
