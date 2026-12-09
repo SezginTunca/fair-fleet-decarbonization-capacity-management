@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-v3_03_emissions_validation_and_ml.py
+s03_emissions_validation_and_ml.py
 ====================================
-Step 3 of Ocean Engineering (OE-D-26-13535) Revision:
+Step 3 — Operational Fuel Accounting, Benchmark Validation, and Structural Attribution:
 1. Harmonizes the fleet onto a unified, empirically calibrated Operational Tier-2
    CO2 baseline (accounting for gear load factors, size-stratified operating hours,
    and bounded age-dependent thermal SFC degradation).
@@ -140,7 +140,7 @@ def evaluate_regressors(X_df: pd.DataFrame, y: np.ndarray, groups: np.ndarray, t
 
 def main():
     print("=" * 72)
-    print(" v3_03_emissions_validation_and_ml.py — Empirical Validation & ML")
+    print(" s03_emissions_validation_and_ml.py — Empirical Validation & ML")
     print("=" * 72)
 
     raw_df = pd.read_parquet(DATA_PATH)
