@@ -1,11 +1,5 @@
 # Fair and effective decarbonization of shared fishing fleets: lessons for environmental capacity management
 
-**Authors:** Sezgin Tunca$^{1,*}$, Zafer Tosunoğlu$^2$  
-**Affiliations:**  
-$^1$ Department of Business and Sustainability, University of Southern Denmark, Campusvej 55, 5230 Odense M, Denmark  
-$^2$ Faculty of Fisheries, Ege University, 35040 Izmir, Türkiye  
-**Target Journal:** *Journal of Environmental Management* (Elsevier)  
-**Corresponding Author:** Dr. Sezgin Tunca (`sezgin.tunca@gmail.com`)
 
 ---
 
