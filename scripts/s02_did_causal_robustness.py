@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-v3_02_did_causal_robustness.py
+s02_did_causal_robustness.py
 ==============================
-Step 2 of Ocean Engineering (OE-D-26-13535) Revision:
+Step 2 — Quasi-Experimental Policy Evaluation and Event-Study Diagnostics:
 Quasi-experimental causal robustness and parallel-trends audit of the
 2014 EU Common Fisheries Policy (Reg. 1380/2013) entry-exit reform.
 
-Addresses Reviewer 2 Comment (3):
+Core Tasks:
   1. Evaluates 8 nested specifications: Naive 2x2 DiD vs. Country+Year TWFE vs.
      Full Structural Controls (+ gear subtype, size, volumetric fullness) vs.
      Verified Non-Imputed Build Years (N=32,034) vs. 2006-2024 Window vs.
@@ -158,7 +158,7 @@ def run_event_study(df_in: pd.DataFrame, label: str) -> tuple[pd.DataFrame, floa
 
 def main():
     print("=" * 72)
-    print(" v3_02_did_causal_robustness.py — DiD Parallel Trends & TWFE Audit")
+    print(" s02_did_causal_robustness.py — DiD Parallel Trends & TWFE Audit")
     print("=" * 72)
 
     df = pd.read_parquet(DATA_PATH)
